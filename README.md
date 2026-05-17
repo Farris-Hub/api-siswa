@@ -1,1 +1,37 @@
-# api-siswa
+# api-siswa-flutter
+
+A comprehensive student management system (`api-siswa`) consisting of a **Node.js backend API** and a **Flutter cross-platform frontend app**.
+
+## Project Structure
+
+This workspace is divided into two primary subdirectories:
+
+1. **[api-siswa-node](./api-siswa-node)**: A Node.js backend server handling the database and RESTful endpoints for student records.
+2. **[flutter_siswa_crud](./flutter_siswa_crud)**: A Flutter application that provides a beautiful, responsive user interface for performing CRUD operations on student data.
+
+---
+
+## 🚀 Getting Started
+
+### 1. Backend Setup (`api-siswa-node`)
+Navigate to the backend directory, install dependencies, and start the development server:
+```bash
+cd api-siswa-node
+npm install
+npm start # or node app.js
+```
+
+### 2. Frontend Setup (`flutter_siswa_crud`)
+Navigate to the Flutter directory, fetch pub packages, and run the app:
+```bash
+cd flutter_siswa_crud
+flutter pub get
+flutter run
+```
+
+---
+
+## 🛠️ Features
+- **Student Data Management**: Complete Create, Read, Update, and Delete (CRUD) operations.
+- **Node.js REST API**: Lightweight and reliable backend endpoints.
+- **Cross-platform UI**: Responsive mobile/desktop frontend powered by Flutter.
